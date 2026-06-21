@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Restaurant Menu</title>
+</head>
+
+<body>
+
+    <h1>Restaurant Menu</h1>
+
+    <a href="/add">Add Food</a>
+
+    <form action="/search">
+        <input type="text" name="keyword">
+        <button>Search</button>
+    </form>
+
+    <br>
+
+    <a href="/?sort=asc">Price Low To High</a>
+
+    <a href="/?sort=desc">Price High To Low</a>
+
+    <hr>
+
+    <% foods.forEach(food=>{ %>
+
+        <h3>
+            <%= food.foodName %>
+        </h3>
+
+        <p>Category: <%= food.category %>
+        </p>
+
+        <p>Price: <%= food.price %>
+        </p>
+
+        <p>Quantity: <%= food.quantity %>
+        </p>
+
+        <p>Rating: <%= food.rating %>
+        </p>
+
+        <a href="/edit/<%= food._id %>">
+            Edit
+        </a>
+
+        <form action="/<%= food._id %>?_method=DELETE" method="POST">
+
+            <button>Delete</button>
+
+        </form>
+
+        <hr>
+
+        <% }) %>
+
+</body>
+
+</html>

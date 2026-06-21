@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h2>Edit Food</h2>
+
+    <form action="/edit/<%= food._id %>?_method=PUT" method="POST">
+
+        <input type="text" name="foodName" value="<%= food.foodName %>">
+
+        <br><br>
+
+        <input type="text" name="category" value="<%= food.category %>">
+
+        <br><br>
+
+        <input type="number" name="price" value="<%= food.price %>">
+
+        <br><br>
+
+        <input type="number" name="quantity" value="<%= food.quantity %>">
+
+        <br><br>
+
+        <input type="number" name="rating" value="<%= food.rating %>">
+
+        <br><br>
+
+        <button>Update</button>
+
+    </form>
+
+</body>
+
+</html>

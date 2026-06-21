@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h2>Search Result</h2>
+
+    <% foods.forEach(food=>{ %>
+
+        <h3>
+            <%= food.foodName %>
+        </h3>
+
+        <p>
+            <%= food.category %>
+        </p>
+
+        <p>
+            <%= food.price %>
+        </p>
+
+        <hr>
+
+        <% }) %>
+
+            <a href="/">Back</a>
+
+</body>
+
+</html>
